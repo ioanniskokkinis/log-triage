@@ -1,8 +1,18 @@
 # log-triage
 
-**Long triangle alert**: Python CLI tool that reads logs files(SSH ``auth`` events) and gives you a short IP Address
+A tool that parses logs into a way to get actual data.
 
-## Version v1.0:
-`pip installl
-pip wire`
+# Setup
+```bash
+python -m pi[p install -e
+pytest -v 
+log-triangle --version
+```
+
+## Status 
+Nothing done.
+<br>
+## Planned 
+- Read log files
+```
 
